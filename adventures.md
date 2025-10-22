@@ -1,0 +1,3 @@
+# ADVENTURES
+
+The adventures are the things that the episodes focus on the most. Caine might be an AI but he does understand that the monotony of the circus could drive any person mad given enough time. To prevent them from going insane Caine develops these so called "Adventures" which usually means that Caine transports the cast to a new location that he created to fullfil a certain task. It is sometimes the case that they are allowed to do an adventure inside of the circus like the adventure he made for pomni to get settled in during episode 1.
